@@ -1,0 +1,157 @@
+<!DOCTYPE html>
+<html lang="id">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Portfolio Pribadi</title>
+    <!-- Google Fonts: Poppins (modern and clean) -->
+    <link
+      href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap"
+      rel="stylesheet"
+    />
+    <!-- AOS for scroll animations -->
+    <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet" />
+    <!-- Font Awesome for Icons (WhatsApp & Instagram) -->
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css"
+    />
+
+    <link rel="stylesheet" href="style.css" />
+    <!-- Particles.js -->
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/particles.js/2.0.0/particles.min.js"></script>
+  </head>
+  <body>
+    <!-- Particles Background -->
+    <div id="particles-js"></div>
+
+    <!-- Navbar -->
+    <nav class="navbar">
+      <div class="logo">Portofolio</div>
+      <ul class="nav-links" id="navLinks">
+        <li><a href="#hero">Home</a></li>
+        <li><a href="#biodata">Biodata</a></li>
+        <li><a href="#sertifikat">Sertifikat</a></li>
+        <li><a href="#social">Kontak</a></li>
+      </ul>
+      <div class="hamburger" id="hamburger">
+        <span></span>
+        <span></span>
+        <span></span>
+      </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section id="hero" class="hero">
+      <div class="hero-content" data-aos="fade-up">
+        <div class="hero-text">
+          <h1>Hello World! Kenalin nih</h1>
+          <p>
+            Saya adalah Mahasiswa Universitas Komputer Indonesia Bandung Jurusan
+            Teknik Informatika, dan saya adalah Programmer Pemula yang ingin
+            memperdalam ilmu tentang dunia Web dan bercita-cita ingin menjadi
+            Web Developer yang expert 😎
+          </p>
+        </div>
+        <div class="hero-image">
+          <!-- GANTI SRC INI DENGAN FOTO ASLI ANDA! 
+                     Contoh: Jika foto lokal, gunakan "images/foto-profil.jpg" 
+                     Jika online, gunakan URL seperti "https://example.com/foto.jpg" 
+                     Ukuran ideal: 300x500px atau rasio portrait untuk full body. -->
+          <img
+            src="Bahan/WhatsApp Image 2025-10-08 at 00.11.50_9c4d127d.jpg"
+            alt="Foto Profil Anda"
+          />
+        </div>
+      </div>
+    </section>
+
+    <!-- Biodata Section -->
+    <section id="biodata" class="biodata">
+      <h2 data-aos="fade-up">Biodata</h2>
+      <div class="biodata-grid" data-aos="fade-up" data-aos-delay="100">
+        <div class="biodata-item">
+          <i class="fas fa-user"></i>
+          <div>
+            <h3>Nama</h3>
+            <p>Andi Muhammad Fauzan Al-Azhar</p>
+          </div>
+        </div>
+        <div class="biodata-item">
+          <i class="fas fa-envelope"></i>
+          <div>
+            <h3>Email</h3>
+            <p>zannwasfound@gmail.com</p>
+          </div>
+        </div>
+        <div class="biodata-item">
+          <i class="fas fa-phone"></i>
+          <div>
+            <h3>Telepon</h3>
+            <p>+62 812 8575 0725</p>
+          </div>
+        </div>
+        <div class="biodata-item">
+          <i class="fas fa-map-marker-alt"></i>
+          <div>
+            <h3>Lokasi</h3>
+            <p>Bandung, Jawa Barat</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Sertifikat Section -->
+    <section id="sertifikat" class="sertifikat">
+      <h2 data-aos="fade-up">Sertifikat Saya</h2>
+      <div class="sertifikat-grid" data-aos="fade-up" data-aos-delay="100">
+        <div class="sertifikat-item">
+          <!--Section Sertifikat! -->
+          <img
+            src="Bahan/Gemini_Generated_Image_85y9uq85y9uq85y9.png"
+            alt="Sertifikat 1"
+          />
+          <div class="sertifikat-overlay">
+            <p>Masih Mencari :c</p>
+          </div>
+        </div>
+        <div class="sertifikat-item">
+          <!-- Section Sosemd! -->
+          <img
+            src="Bahan/Gemini_Generated_Image_85y9uq85y9uq85y9.png"
+            alt="Sertifikat 2"
+          />
+          <div class="sertifikat-overlay">
+            <p>Masih mencari :c</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Social Media Section -->
+    <section id="social" class="social">
+      <h2 data-aos="fade-up">Mutualan Yok!</h2>
+      <div class="social-links" data-aos="fade-up" data-aos-delay="100">
+        <!-- Section Whatsapp -->
+        <a href="https://wa.me/6281285750725" target="_blank">
+          <i class="fab fa-whatsapp" style="color: #25d366"></i>
+          WhatsApp
+        </a>
+        <!-- Section Ig -->
+        <a href="https://instagram.com/zwithan" target="_blank">
+          <i class="fab fa-instagram" style="color: #e4405f"></i>
+          Instagram
+        </a>
+      </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+      <p>&copy; 2025 Zann Sigma with no one. Senyumlah Setiap Saat <3</p>
+    </footer>
+
+    <!-- Scripts -->
+    <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+    <script src="script.js"></script>
+  </body>
+</html>
